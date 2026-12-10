@@ -8,9 +8,9 @@
 
 </div>
 
-<p align="center"><a href="https://t.me/LasryAccs_bot"><img src="https://img.shields.io/badge/Живое_демо-@LasryAccs__bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
+<p align="center"><a href="https://t.me/BubblePassBot"><img src="https://img.shields.io/badge/Живое_демо-@BubblePassBot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
 
-<p align="center"><b>Попробовать:</b> <a href="https://t.me/LasryAccs_bot">@LasryAccs_bot</a>. Добавь бота админом в свою тестовую группу и настрой тарифы. Оплата в демо-режиме.</p>
+<p align="center"><b>Попробовать:</b> <a href="https://t.me/BubblePassBot">@BubblePassBot</a>. Добавь бота админом в свою тестовую группу и настрой тарифы. Оплата в демо-режиме.</p>
 
 ## Как выглядит
 
