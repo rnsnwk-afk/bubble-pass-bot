@@ -1,22 +1,26 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="Bubble Pass — Доступ в закрытые группы">
+  </picture>
+</p>
 
-# Bubble Pass
+<p align="center">
+  <a href="https://t.me/BubblePassBot"><img src="docs/readme/demo-gold.svg" alt="Демо" width="105"></a> &nbsp;
+  <a href="#start"><img src="docs/readme/start.svg" alt="Запуск" width="112"></a>
+</p>
 
-**Платный вход в Telegram-группы: доступ навсегда или на время, оплата Stars, СБП и CryptoBot.**
+<p align="center"><strong>Платный вход в Telegram-группы: доступ навсегда или на время, оплата Stars, СБП и CryptoBot.</strong></p>
 
-[![tests](https://github.com/rnsnwk-afk/bubble-pass-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/bubble-pass-bot/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-
-</div>
-
-<p align="center"><a href="https://t.me/BubblePassBot"><img src="https://img.shields.io/badge/Живое_демо-@BubblePassBot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
+<p align="center"><sub>Python · aiogram 3 · Telegram Stars · SQLite · <a href="LICENSE">MIT</a></sub></p>
 
 <p align="center"><b>Попробовать:</b> <a href="https://t.me/BubblePassBot">@BubblePassBot</a>. Добавь бота админом в свою тестовую группу и настрой тарифы. Оплата в демо-режиме.</p>
 
-## Как выглядит
+## <a><img src="docs/readme/key.svg" width="35" alt="" align="absmiddle"></a>Как выглядит
 
 <p align="center"><img src="docs/chat.png" width="380" alt="чат с ботом"></p>
 
-## Описание
+## <a><img src="docs/readme/key.svg" width="35" alt="" align="absmiddle"></a>Описание
 
 Бот продаёт вход в закрытую группу. Владелец сам настраивает, как продавать: **навсегда**, **на время** (7, 30, 90, 365 дней или свой срок) или и так, и так. Оплата через Telegram Stars, СБП (Platega) или CryptoBot. Когда срок заканчивается, бот сам исключает из группы и предлагает продлить.
 
@@ -58,7 +62,9 @@
   - если группа стала супергруппой (сменился id), все данные переезжают на новый id;
   - исключения идут не больше 20 за раз с паузой, чтобы не упереться в лимиты Telegram.
 
-## Запуск
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Запуск
 
 ```bash
 pip install -r requirements.txt
@@ -68,7 +74,7 @@ cp .env.example .env        # BOT_TOKEN, ADMIN_IDS
 
 Mini App и туннель здесь не нужны: бот работает через long polling. Заявки на вступление работают в супергруппах. Обычная группа становится супергруппой, если, например, открыть историю чата для новых участников.
 
-## Тесты
+## <a><img src="docs/readme/check.svg" width="35" alt="" align="absmiddle"></a>Тесты
 
 ```bash
 python -m unittest -v tests.test_pass   # 24 теста, Telegram не нужен
@@ -85,4 +91,8 @@ python -m unittest -v tests.test_pass   # 24 теста, Telegram не нуже�
 
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-gold.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[![tests](https://github.com/rnsnwk-afk/bubble-pass-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/bubble-pass-bot/actions/workflows/tests.yml) · [Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
